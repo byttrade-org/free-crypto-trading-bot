@@ -58,7 +58,7 @@ What the extras add:
 
 | Install | What you get |
 |---|---|
-| `free-crypto-trading-bot` | backtest only: numpy and pandas |
+| `free-crypto-trading-bot` | backtest only: numpy |
 | `free-crypto-trading-bot[live]` | the executor and the panel: adds the [bytx](https://github.com/byttrade/bytx) SDK |
 | `free-crypto-trading-bot[agent]` | the MCP server for your own agent: adds the `mcp` package |
 | `free-crypto-trading-bot[all]` | `live` and `agent` together |

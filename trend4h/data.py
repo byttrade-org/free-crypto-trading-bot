@@ -6,6 +6,7 @@ Cache layout (plain CSV, one file per coin and series):
 """
 from __future__ import annotations
 
+import csv
 import json
 import ssl
 import time
@@ -15,7 +16,6 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import numpy as np
-import pandas as pd
 
 from .indicators import TF_MS
 
@@ -78,12 +78,11 @@ def fetch(coins=COINS, start=HISTORY_START, end="2026-06-30", data_dir=DATA_DIR,
         for tf in ("4h", "1d"):
             raw = _pages("/fapi/v1/klines", t0, t1, 1500, lambda k: k[0], symbol=sym, interval=tf)
             rows = [(int(k[0]), *(float(x) for x in k[1:6])) for k in raw if k[0] + TF_MS[tf] <= now]  # closed bars only
-            pd.DataFrame(rows, columns=["ts", "open", "high", "low", "close", "volume"]).to_csv(
-                data_dir / f"{coin}_{tf}.csv", index=False)
+            _write_csv(data_dir / f"{coin}_{tf}.csv", ["ts", "open", "high", "low", "close", "volume"], rows)
             log(f"{coin} {tf}: {len(rows)} bars")
         raw = _pages("/fapi/v1/fundingRate", t0, t1, 1000, lambda f: f["fundingTime"], symbol=sym)
-        pd.DataFrame([(int(f["fundingTime"]), float(f["fundingRate"])) for f in raw], columns=["ts", "rate"]).to_csv(
-            data_dir / f"{coin}_funding.csv", index=False)
+        _write_csv(data_dir / f"{coin}_funding.csv", ["ts", "rate"],
+                   [(int(f["fundingTime"]), float(f["fundingRate"])) for f in raw])
         log(f"{coin} funding: {len(raw)} rows")
 
 
@@ -100,9 +99,9 @@ def load_bars(coin: str, tf: str, data_dir=DATA_DIR) -> dict:
     path = Path(data_dir) / f"{coin}_{tf}.csv"
     if not path.exists():
         raise FileNotFoundError(f"{path} not found - run `python -m trend4h fetch` first")
-    df = pd.read_csv(path)
-    out = {k: df[k].to_numpy(dtype=float) for k in ("open", "high", "low", "close")}
-    out["ts"] = df["ts"].to_numpy(dtype=np.int64)
+    df = _read_csv(path)
+    out = {k: df[k] for k in ("open", "high", "low", "close")}
+    out["ts"] = df["ts"].astype(np.int64)  # ms timestamps are exact in float64 (< 2**53)
     return out
 
 
@@ -111,4 +110,20 @@ def load_funding(coin: str, data_dir=DATA_DIR) -> np.ndarray:
     path = Path(data_dir) / f"{coin}_funding.csv"
     if not path.exists():
         return np.empty((0, 2))
-    return pd.read_csv(path).to_numpy(dtype=float).reshape(-1, 2)
+    df = _read_csv(path)
+    return np.column_stack([df["ts"], df["rate"]]).reshape(-1, 2)
+
+
+def _write_csv(path, header, rows):
+    with open(path, "w", newline="") as fh:
+        w = csv.writer(fh, lineterminator="\n")
+        w.writerow(header)
+        w.writerows(rows)
+
+
+def _read_csv(path) -> dict:
+    """{column: float array} of a CSV with a header row (written by fetch, or by older versions with pandas)."""
+    with open(path, newline="") as fh:
+        rows = list(csv.reader(fh))
+    cols = np.array(rows[1:], dtype=float).reshape(-1, len(rows[0]))
+    return {name: cols[:, i] for i, name in enumerate(rows[0])}

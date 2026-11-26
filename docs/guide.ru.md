@@ -58,7 +58,7 @@ pip install -e '.[live]'
 
 | Установка | Что получаете |
 |---|---|
-| `free-crypto-trading-bot` | только бэктест: numpy и pandas |
+| `free-crypto-trading-bot` | только бэктест: numpy |
 | `free-crypto-trading-bot[live]` | исполнитель и панель: добавляет SDK [bytx](https://github.com/byttrade/bytx) |
 | `free-crypto-trading-bot[agent]` | MCP-сервер для своего агента: добавляет пакет `mcp` |
 | `free-crypto-trading-bot[all]` | `live` и `agent` вместе |
