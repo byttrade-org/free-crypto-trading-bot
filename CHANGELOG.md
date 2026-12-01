@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.5
+
+- No pandas dependency: candle CSV files are read and written with csv and numpy (the same files). Smaller install;
+  programs that bundle trend4h without pandas (ArbDesk) can run backtests again.
+
 ## 1.0.4
 
 - Panel: the BYTtrade look shared with ArbDesk: dark theme by default, lime accent, the BYTtrade mark. The light
