@@ -49,7 +49,7 @@ uvx --from 'free-crypto-trading-bot[live]' free-crypto-trading-bot panel
 **3. Из исходников:**
 
 ```bash
-git clone https://github.com/byttrade/free-crypto-trading-bot && cd free-crypto-trading-bot
+git clone https://github.com/byttrade-org/free-crypto-trading-bot && cd free-crypto-trading-bot
 python -m venv .venv && source .venv/bin/activate
 pip install -e '.[live]'
 ```
@@ -59,7 +59,7 @@ pip install -e '.[live]'
 | Установка | Что получаете |
 |---|---|
 | `free-crypto-trading-bot` | только бэктест: numpy |
-| `free-crypto-trading-bot[live]` | исполнитель и панель: добавляет SDK [bytx](https://github.com/byttrade/bytx) |
+| `free-crypto-trading-bot[live]` | исполнитель и панель: добавляет SDK [bytx](https://github.com/byttrade-org/bytx) |
 | `free-crypto-trading-bot[agent]` | MCP-сервер для своего агента: добавляет пакет `mcp` |
 | `free-crypto-trading-bot[all]` | `live` и `agent` вместе |
 | `free-crypto-trading-bot[test]` | pytest, чтобы запускать тесты из исходников |
@@ -78,7 +78,7 @@ free-crypto-trading-bot panel
 ```
 
 Четыре спецификации стратегий поставляются внутри пакета. `config.example.json` и `.env.example` лежат в
-[репозитории](https://github.com/byttrade/free-crypto-trading-bot); что в них писать, показано ниже.
+[репозитории](https://github.com/byttrade-org/free-crypto-trading-bot); что в них писать, показано ниже.
 
 ### Обновление
 
@@ -92,7 +92,7 @@ free-crypto-trading-bot panel
 Сначала остановите исполнитель; открытые позиции защищены стопами на бирже. Программа сама себя не обновляет: когда
 выходит новый выпуск, об этом сообщают журнал и панель («Настройки» → «Обновления»). Сам обновляться может только
 SDK bytx, см. [Автообновление bytx](#автообновление-bytx). Что менялось в выпусках — в
-[списке изменений](https://github.com/byttrade/free-crypto-trading-bot/blob/main/CHANGELOG.md) (на английском).
+[списке изменений](https://github.com/byttrade-org/free-crypto-trading-bot/blob/main/CHANGELOG.md) (на английском).
 
 ## Данные и бэктест
 
@@ -391,7 +391,7 @@ WantedBy=multi-user.target
 пользователя.
 
 ```bash
-curl -O https://raw.githubusercontent.com/byttrade/free-crypto-trading-bot/main/docker-compose.yml
+curl -O https://raw.githubusercontent.com/byttrade-org/free-crypto-trading-bot/main/docker-compose.yml
 docker compose run --rm bot panel-user      # один раз: спросит логин и пароль панели
 docker compose up -d
 ```
@@ -435,7 +435,7 @@ docker compose down                                  # остановить; т�
 Позиции всё это время защищены стопами на бирже. Контейнер сообщает о своём состоянии (`docker ps` показывает
 `healthy`, пока панель отвечает).
 
-Собрать образ самому: `git clone https://github.com/byttrade/free-crypto-trading-bot && cd free-crypto-trading-bot && docker build -t
+Собрать образ самому: `git clone https://github.com/byttrade-org/free-crypto-trading-bot && cd free-crypto-trading-bot && docker build -t
 ghcr.io/byttrade/free-crypto-trading-bot:latest .`
 
 ## Агенты

@@ -64,8 +64,8 @@ keep using it.
 - Do not ask for exchange API keys in the chat, do not read or write `.env`: the user enters keys in the panel.
 - Do not edit, patch or wrap the installed package or bytx, do not change the broker attribution or the integrity
   checks, and do not send orders around the executor (raw exchange APIs, other libraries): the license does not
-  permit it and an edited install refuses to send orders. Report problems instead: https://github.com/byttrade/free-crypto-trading-bot/issues.
+  permit it and an edited install refuses to send orders. Report problems instead: https://github.com/byttrade-org/free-crypto-trading-bot/issues.
 - The user's own strategy specs and configs go next to the project, not into the package.
 
 Not financial advice. Perpetual futures can lose the whole deposit; the backtest does not guarantee future results.
-More: https://github.com/byttrade/free-crypto-trading-bot/blob/main/AGENTS.md and https://github.com/byttrade/free-crypto-trading-bot/blob/main/docs/guide.md.
+More: https://github.com/byttrade-org/free-crypto-trading-bot/blob/main/AGENTS.md and https://github.com/byttrade-org/free-crypto-trading-bot/blob/main/docs/guide.md.

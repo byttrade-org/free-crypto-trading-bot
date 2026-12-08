@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/byttrade/free-crypto-trading-bot/main/docs/img/banner.svg" alt="Free Crypto Trading Bot by BYTtrade — стратегии трендследования 4h для крипто-фьючерсов" width="100%">
+  <img src="https://raw.githubusercontent.com/byttrade-org/free-crypto-trading-bot/main/docs/img/banner.svg" alt="Free Crypto Trading Bot by BYTtrade — стратегии трендследования 4h для крипто-фьючерсов" width="100%">
 </p>
 
 <h1 align="center">Бесплатный торговый бот для крипты от BYTtrade</h1>
@@ -12,7 +12,7 @@
 <p align="center">
   <img alt="цена: бесплатно" src="https://img.shields.io/badge/price-free-b0f542?style=flat-square">
   <a href="https://pypi.org/project/free-crypto-trading-bot/"><img alt="PyPI" src="https://img.shields.io/pypi/v/free-crypto-trading-bot?style=flat-square&color=b0f542"></a>
-  <a href="https://github.com/byttrade/free-crypto-trading-bot/actions/workflows/tests.yml"><img alt="тесты" src="https://img.shields.io/github/actions/workflow/status/byttrade/free-crypto-trading-bot/tests.yml?branch=main&style=flat-square&label=tests"></a>
+  <a href="https://github.com/byttrade-org/free-crypto-trading-bot/actions/workflows/tests.yml"><img alt="тесты" src="https://img.shields.io/github/actions/workflow/status/byttrade/free-crypto-trading-bot/tests.yml?branch=main&style=flat-square&label=tests"></a>
   <img alt="бирж: 11" src="https://img.shields.io/badge/exchanges-11-b0f542?style=flat-square">
   <img alt="strategies" src="https://img.shields.io/badge/strategies-4%20×%204h%20trend-17c964?style=flat-square">
   <img alt="python 3.10+" src="https://img.shields.io/badge/python-3.10%2B-3776ab?style=flat-square&logo=python&logoColor=white">
@@ -23,17 +23,17 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/byttrade/free-crypto-trading-bot/main/docs/img/logos/binance.svg" height="26" alt="Binance">&nbsp;
-  <img src="https://raw.githubusercontent.com/byttrade/free-crypto-trading-bot/main/docs/img/logos/bybit.svg" height="26" alt="Bybit">&nbsp;
-  <img src="https://raw.githubusercontent.com/byttrade/free-crypto-trading-bot/main/docs/img/logos/okx.svg" height="26" alt="OKX">&nbsp;
-  <img src="https://raw.githubusercontent.com/byttrade/free-crypto-trading-bot/main/docs/img/logos/bitget.svg" height="26" alt="Bitget">&nbsp;
-  <img src="https://raw.githubusercontent.com/byttrade/free-crypto-trading-bot/main/docs/img/logos/kucoin.svg" height="26" alt="KuCoin">&nbsp;
-  <img src="https://raw.githubusercontent.com/byttrade/free-crypto-trading-bot/main/docs/img/logos/gate.svg" height="26" alt="Gate">&nbsp;
-  <img src="https://raw.githubusercontent.com/byttrade/free-crypto-trading-bot/main/docs/img/logos/mexc.svg" height="26" alt="MEXC">&nbsp;
-  <img src="https://raw.githubusercontent.com/byttrade/free-crypto-trading-bot/main/docs/img/logos/htx.svg" height="26" alt="HTX">&nbsp;
-  <img src="https://raw.githubusercontent.com/byttrade/free-crypto-trading-bot/main/docs/img/logos/bingx.svg" height="26" alt="BingX">&nbsp;
-  <img src="https://raw.githubusercontent.com/byttrade/free-crypto-trading-bot/main/docs/img/logos/hyperliquid.svg" height="26" alt="Hyperliquid">&nbsp;
-  <img src="https://raw.githubusercontent.com/byttrade/free-crypto-trading-bot/main/docs/img/logos/blofin.svg" height="26" alt="BloFin">
+  <img src="https://raw.githubusercontent.com/byttrade-org/free-crypto-trading-bot/main/docs/img/logos/binance.svg" height="26" alt="Binance">&nbsp;
+  <img src="https://raw.githubusercontent.com/byttrade-org/free-crypto-trading-bot/main/docs/img/logos/bybit.svg" height="26" alt="Bybit">&nbsp;
+  <img src="https://raw.githubusercontent.com/byttrade-org/free-crypto-trading-bot/main/docs/img/logos/okx.svg" height="26" alt="OKX">&nbsp;
+  <img src="https://raw.githubusercontent.com/byttrade-org/free-crypto-trading-bot/main/docs/img/logos/bitget.svg" height="26" alt="Bitget">&nbsp;
+  <img src="https://raw.githubusercontent.com/byttrade-org/free-crypto-trading-bot/main/docs/img/logos/kucoin.svg" height="26" alt="KuCoin">&nbsp;
+  <img src="https://raw.githubusercontent.com/byttrade-org/free-crypto-trading-bot/main/docs/img/logos/gate.svg" height="26" alt="Gate">&nbsp;
+  <img src="https://raw.githubusercontent.com/byttrade-org/free-crypto-trading-bot/main/docs/img/logos/mexc.svg" height="26" alt="MEXC">&nbsp;
+  <img src="https://raw.githubusercontent.com/byttrade-org/free-crypto-trading-bot/main/docs/img/logos/htx.svg" height="26" alt="HTX">&nbsp;
+  <img src="https://raw.githubusercontent.com/byttrade-org/free-crypto-trading-bot/main/docs/img/logos/bingx.svg" height="26" alt="BingX">&nbsp;
+  <img src="https://raw.githubusercontent.com/byttrade-org/free-crypto-trading-bot/main/docs/img/logos/hyperliquid.svg" height="26" alt="Hyperliquid">&nbsp;
+  <img src="https://raw.githubusercontent.com/byttrade-org/free-crypto-trading-bot/main/docs/img/logos/blofin.svg" height="26" alt="BloFin">
 </p>
 
 <p align="center">
@@ -88,7 +88,7 @@ uvx --from 'free-crypto-trading-bot[live]' free-crypto-trading-bot panel
 **Docker:**
 
 ```bash
-curl -O https://raw.githubusercontent.com/byttrade/free-crypto-trading-bot/main/docker-compose.yml
+curl -O https://raw.githubusercontent.com/byttrade-org/free-crypto-trading-bot/main/docker-compose.yml
 docker compose run --rm bot panel-user     # один раз: логин панели
 docker compose up -d                       # откройте http://127.0.0.1:8790
 ```
@@ -96,7 +96,7 @@ docker compose up -d                       # откройте http://127.0.0.1:8
 **Из исходников:**
 
 ```bash
-git clone https://github.com/byttrade/free-crypto-trading-bot && cd free-crypto-trading-bot
+git clone https://github.com/byttrade-org/free-crypto-trading-bot && cd free-crypto-trading-bot
 pip install -e '.[live]'
 python -m trend4h panel
 ```
@@ -202,7 +202,7 @@ free-crypto-trading-bot report         # все четыре стратегии 
 ## 🔌 Биржи
 
 Binance, Bybit, OKX, BingX, KuCoin, Hyperliquid, Bitget, Gate, MEXC, HTX и BloFin — через SDK
-[bytx](https://github.com/byttrade/bytx). Демо-счета работают на Binance, Bybit, OKX, BingX, Hyperliquid, Bitget, Gate
+[bytx](https://github.com/byttrade-org/bytx). Демо-счета работают на Binance, Bybit, OKX, BingX, Hyperliquid, Bitget, Gate
 и BloFin; у KuCoin, MEXC и HTX демо-среды нет. См. [ключи бирж](docs/guide.ru.md#ключи-бирж).
 
 ## 🤖 Свой ИИ-агент

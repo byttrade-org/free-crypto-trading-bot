@@ -28,7 +28,7 @@ docker compose run --rm bot panel-user             # once: the panel login
 docker compose up -d                               # http://127.0.0.1:8790
 
 # 4. From source
-git clone https://github.com/byttrade/free-crypto-trading-bot && cd free-crypto-trading-bot && pip install -e '.[live]'
+git clone https://github.com/byttrade-org/free-crypto-trading-bot && cd free-crypto-trading-bot && pip install -e '.[live]'
 ```
 
 Extras: `live` (executor and panel, adds the bytx SDK), `agent` (the MCP server), `all`, `test`.
@@ -55,11 +55,11 @@ Built-in strategies: `st4h_ema50_1d`, `kc2_4h_adx1d`, `zmid1d_cloud4h`, `bbw1d_l
 
 ## Documentation
 
-- [README](https://github.com/byttrade/free-crypto-trading-bot/blob/main/README.md): overview, results, limitations.
-- [Guide](https://github.com/byttrade/free-crypto-trading-bot/blob/main/docs/guide.md): installation, settings, exchange keys, the panel, Docker, a server,
+- [README](https://github.com/byttrade-org/free-crypto-trading-bot/blob/main/README.md): overview, results, limitations.
+- [Guide](https://github.com/byttrade-org/free-crypto-trading-bot/blob/main/docs/guide.md): installation, settings, exchange keys, the panel, Docker, a server,
   errors, FAQ.
-- [Research](https://github.com/byttrade/free-crypto-trading-bot/blob/main/docs/research.md): test conditions, full results, controls, limitations.
-- [Agent API](https://github.com/byttrade/free-crypto-trading-bot/blob/main/docs/agent-api.md): HTTP API and MCP tools, rights, error codes.
+- [Research](https://github.com/byttrade-org/free-crypto-trading-bot/blob/main/docs/research.md): test conditions, full results, controls, limitations.
+- [Agent API](https://github.com/byttrade-org/free-crypto-trading-bot/blob/main/docs/agent-api.md): HTTP API and MCP tools, rights, error codes.
 
 ## What you may do for the user
 
@@ -139,4 +139,4 @@ take-profit levels; the exchange statement is the source of truth.
 
 - Tests: `pip install -e '.[test]' && pytest` (no network, no keys).
 - The project is published for use, not for modification: do not send pull requests that change the trading
-  code, the attribution or the checks. Report problems at https://github.com/byttrade/free-crypto-trading-bot/issues.
+  code, the attribution or the checks. Report problems at https://github.com/byttrade-org/free-crypto-trading-bot/issues.

@@ -49,7 +49,7 @@ uvx --from 'free-crypto-trading-bot[live]' free-crypto-trading-bot panel
 **3. From source:**
 
 ```bash
-git clone https://github.com/byttrade/free-crypto-trading-bot && cd free-crypto-trading-bot
+git clone https://github.com/byttrade-org/free-crypto-trading-bot && cd free-crypto-trading-bot
 python -m venv .venv && source .venv/bin/activate
 pip install -e '.[live]'
 ```
@@ -59,7 +59,7 @@ What the extras add:
 | Install | What you get |
 |---|---|
 | `free-crypto-trading-bot` | backtest only: numpy |
-| `free-crypto-trading-bot[live]` | the executor and the panel: adds the [bytx](https://github.com/byttrade/bytx) SDK |
+| `free-crypto-trading-bot[live]` | the executor and the panel: adds the [bytx](https://github.com/byttrade-org/bytx) SDK |
 | `free-crypto-trading-bot[agent]` | the MCP server for your own agent: adds the `mcp` package |
 | `free-crypto-trading-bot[all]` | `live` and `agent` together |
 | `free-crypto-trading-bot[test]` | pytest, to run the tests of a source checkout |
@@ -79,7 +79,7 @@ free-crypto-trading-bot panel
 ```
 
 The four strategy specifications ship inside the package. `config.example.json` and `.env.example` are in the
-[repository](https://github.com/byttrade/free-crypto-trading-bot); the guide below shows what goes into them.
+[repository](https://github.com/byttrade-org/free-crypto-trading-bot); the guide below shows what goes into them.
 
 ### Updating
 
@@ -93,7 +93,7 @@ The four strategy specifications ship inside the package. `config.example.json` 
 Stop the executor first; open positions keep their stops on the exchange. The program never updates itself: when
 a newer release is out, the journal and the panel (Settings, Updates) say so. Only the bytx SDK can update on its
 own, see [bytx auto-update](#bytx-auto-update). Changes of each release are in the
-[changelog](https://github.com/byttrade/free-crypto-trading-bot/blob/main/CHANGELOG.md).
+[changelog](https://github.com/byttrade-org/free-crypto-trading-bot/blob/main/CHANGELOG.md).
 
 ## Data and backtest
 
@@ -394,7 +394,7 @@ survive (the `.env` with keys, `state/`, `data/`) lives in the volume mounted at
 unprivileged user.
 
 ```bash
-curl -O https://raw.githubusercontent.com/byttrade/free-crypto-trading-bot/main/docker-compose.yml
+curl -O https://raw.githubusercontent.com/byttrade-org/free-crypto-trading-bot/main/docker-compose.yml
 docker compose run --rm bot panel-user      # once: asks for the login and password of the panel
 docker compose up -d
 ```
@@ -438,7 +438,7 @@ After the container restarts the panel is up again but the executor is not start
 Start. Positions keep their stops on the exchange meanwhile. The container reports its health (`docker ps` shows
 `healthy` while the panel answers).
 
-To build the image yourself: `git clone https://github.com/byttrade/free-crypto-trading-bot && cd free-crypto-trading-bot && docker build -t
+To build the image yourself: `git clone https://github.com/byttrade-org/free-crypto-trading-bot && cd free-crypto-trading-bot && docker build -t
 ghcr.io/byttrade/free-crypto-trading-bot:latest .`
 
 ## Agents

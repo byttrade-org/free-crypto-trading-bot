@@ -1,12 +1,12 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.byttrade/free-crypto-trading-bot",
+  "name": "com.byttrade/free-crypto-trading-bot",
   "title": "Free Crypto Trading Bot",
   "description": "Status, positions, trades and demo-account control of the Free Crypto Trading Bot panel.",
   "version": "1.0.5",
-  "websiteUrl": "https://github.com/byttrade/free-crypto-trading-bot",
+  "websiteUrl": "https://github.com/byttrade-org/free-crypto-trading-bot",
   "repository": {
-    "url": "https://github.com/byttrade/free-crypto-trading-bot",
+    "url": "https://github.com/byttrade-org/free-crypto-trading-bot",
     "source": "github"
   },
   "packages": [

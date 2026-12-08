@@ -28,10 +28,10 @@ dependencies = ["numpy>=1.22"]
 
 [project.urls]
 Homepage = "https://byttrade.com/?utm_source=github&utm_medium=free_tool&utm_campaign=free-crypto-trading-bot&utm_content=pypi"
-Repository = "https://github.com/byttrade/free-crypto-trading-bot"
-Documentation = "https://github.com/byttrade/free-crypto-trading-bot/blob/main/docs/guide.md"
-Issues = "https://github.com/byttrade/free-crypto-trading-bot/issues"
-Changelog = "https://github.com/byttrade/free-crypto-trading-bot/blob/main/CHANGELOG.md"
+Repository = "https://github.com/byttrade-org/free-crypto-trading-bot"
+Documentation = "https://github.com/byttrade-org/free-crypto-trading-bot/blob/main/docs/guide.md"
+Issues = "https://github.com/byttrade-org/free-crypto-trading-bot/issues"
+Changelog = "https://github.com/byttrade-org/free-crypto-trading-bot/blob/main/CHANGELOG.md"
 
 [project.scripts]
 free-crypto-trading-bot = "trend4h.__main__:main"
