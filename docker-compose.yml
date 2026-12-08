@@ -1,7 +1,7 @@
 # Free Crypto Trading Bot by BYTtrade.
 #
 # The image is published with every release. To build it yourself from a checkout:
-#   docker build -t ghcr.io/byttrade/free-crypto-trading-bot:latest .
+#   docker build -t ghcr.io/byttrade-org/free-crypto-trading-bot:latest .
 #
 # First run (creates the panel login; the panel does not start without it):
 #   docker compose run --rm bot panel-user
@@ -13,7 +13,7 @@
 # change the port line to 0.0.0.0.
 services:
   bot:
-    image: ghcr.io/byttrade/free-crypto-trading-bot:latest
+    image: ghcr.io/byttrade-org/free-crypto-trading-bot:latest
     command: ["panel", "--host", "0.0.0.0", "--trust-local-publish"]
     ports:
       - "127.0.0.1:8790:8790"

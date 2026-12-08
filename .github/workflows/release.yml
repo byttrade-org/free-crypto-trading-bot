@@ -1,7 +1,7 @@
 name: release
 
 # A tag v* builds the container image and the Python packages.
-# The image goes to ghcr.io/byttrade/free-crypto-trading-bot; the sdist and wheel are kept as a build artifact.
+# The image goes to ghcr.io/byttrade-org/free-crypto-trading-bot; the sdist and wheel are kept as a build artifact.
 # Nothing is uploaded to PyPI from here.
 on:
   push:
@@ -44,7 +44,7 @@ jobs:
       - id: meta
         uses: docker/metadata-action@v5
         with:
-          images: ghcr.io/byttrade/free-crypto-trading-bot
+          images: ghcr.io/byttrade-org/free-crypto-trading-bot
           tags: |
             type=semver,pattern={{version}}
             type=semver,pattern={{major}}.{{minor}}

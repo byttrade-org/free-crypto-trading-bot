@@ -386,7 +386,7 @@ WantedBy=multi-user.target
 
 ## Docker
 
-Образ `ghcr.io/byttrade/free-crypto-trading-bot` содержит панель и исполнитель. Всё, что должно сохраняться (`.env`
+Образ `ghcr.io/byttrade-org/free-crypto-trading-bot` содержит панель и исполнитель. Всё, что должно сохраняться (`.env`
 с ключами, `state/`, `data/`), лежит в томе, подключённом как `/data`. Процесс работает от непривилегированного
 пользователя.
 
@@ -436,7 +436,7 @@ docker compose down                                  # остановить; т�
 `healthy`, пока панель отвечает).
 
 Собрать образ самому: `git clone https://github.com/byttrade-org/free-crypto-trading-bot && cd free-crypto-trading-bot && docker build -t
-ghcr.io/byttrade/free-crypto-trading-bot:latest .`
+ghcr.io/byttrade-org/free-crypto-trading-bot:latest .`
 
 ## Агенты
 

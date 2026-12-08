@@ -389,7 +389,7 @@ refuses to start.
 
 ## Docker
 
-The image `ghcr.io/byttrade/free-crypto-trading-bot` holds the panel and the executor. Everything that must
+The image `ghcr.io/byttrade-org/free-crypto-trading-bot` holds the panel and the executor. Everything that must
 survive (the `.env` with keys, `state/`, `data/`) lives in the volume mounted at `/data`. The process runs as an
 unprivileged user.
 
@@ -439,7 +439,7 @@ Start. Positions keep their stops on the exchange meanwhile. The container repor
 `healthy` while the panel answers).
 
 To build the image yourself: `git clone https://github.com/byttrade-org/free-crypto-trading-bot && cd free-crypto-trading-bot && docker build -t
-ghcr.io/byttrade/free-crypto-trading-bot:latest .`
+ghcr.io/byttrade-org/free-crypto-trading-bot:latest .`
 
 ## Agents
 

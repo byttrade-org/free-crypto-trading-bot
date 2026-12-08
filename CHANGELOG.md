@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.6
+
+- The project moved to the byttrade-org GitHub organization; old github.com/byttrade links redirect.
+- The container image is now published as `ghcr.io/byttrade-org/free-crypto-trading-bot` (1.0.5 and older stay at
+  `ghcr.io/byttrade/free-crypto-trading-bot`).
+- MCP Registry name: `com.byttrade/free-crypto-trading-bot`.
+
 ## 1.0.5
 
 - No pandas dependency: candle CSV files are read and written with csv and numpy (the same files). Smaller install;
