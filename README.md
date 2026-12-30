@@ -20,6 +20,7 @@ a web panel and 11 exchanges. Free.</b>
   <img alt="MCP" src="https://img.shields.io/badge/AI%20agents-MCP%20%2B%20HTTP-1e90ff?style=flat-square">
   <img alt="license: source-available" src="https://img.shields.io/badge/license-source--available-555?style=flat-square">
   <img alt="status: research" src="https://img.shields.io/badge/status-research-f5a524?style=flat-square">
+  <a href="https://www.tensorblock.co/mcp/servers/github-byttrade-org-free-crypto-trading-bot-03bc4066"><img src="https://mcp-index.tensorblock.co/v1/servers/github-byttrade-org-free-crypto-trading-bot-03bc4066/badge.svg" alt="Indexed on TensorBlock MCP Index" /></a>
 </p>
 
 <p align="center">
